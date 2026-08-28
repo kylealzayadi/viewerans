@@ -1,4 +1,5 @@
 mss>=9.0
 Pillow>=10.0
 numpy>=1.26
-anthropic>=0.40
+# Answers now come from the Claude Code CLI (your subscription), not the
+# pay-per-token Anthropic API — no `anthropic` package or API key needed.
